@@ -1,0 +1,181 @@
+Udemy
+Design Patterns in Modern C++
+
+Course content
+25 sections • 129 lectures • 12h 27m total length
+
+    Introduction5:38
+
+
+    Overview0:52
+    Single Responsibility Principle6:48
+    Open-Closed Principle14:51
+    Liskov Substitution Principle7:17
+    Interface Segregation Principle6:33
+    Dependency Inversion Principle13:21
+    Summary2:26
+
+    Gamma Categorization3:36
+    Overview1:43
+    Life Without Builders3:50
+    Builder6:40
+    Fluent Builder9:02
+    Groovy-Style Builder8:12
+    Builder Facets14:55
+    Builder Coding Exercise
+    Summary0:57
+
+    Overview3:20
+    Point Example4:05
+    Factory Method4:00
+    Factory3:59
+    Inner Factory4:02
+    Abstract Factory12:25
+    Functional Factory3:46
+    Factory Coding Exercise
+    Summary1:15
+
+    Overview1:59
+    Record Keeping6:33
+    Prototype5:02
+    Prototype Factory7:09
+    Prototype via Serialization11:33
+    Prototype Coding Exercise
+    Summary1:08
+
+    Overview2:43
+    Singleton Implementation6:52
+    Testability Issues5:04
+    Singleton in Dependency Injection6:24
+    Singleton Lifetime in DI Container5:40
+    Monostate2:49
+    Multiton8:36
+    Singleton Coding Exercise
+    Summary1:50
+
+    Overview2:36
+    Vector/Raster Demo9:12
+    Adapter Caching7:14
+    Adapter Coding Exercise
+    Summary1:10
+
+    Overview1:46
+    Pimpl Idiom8:54
+    Shrink-Wrapped Pimpl7:35
+    Bridge Implementation8:22
+    Bridge Coding Exercise
+    Summary0:21
+
+    Overview1:53
+    Geometric Shapes4:34
+    Neural Networks15:19
+    Array-Backed Properties9:37
+    Composite Coding Exercise
+    Summary2:02
+
+    Overview1:46
+    Dynamic Decorator9:32
+    Static Decorator12:10
+    Functional Decorator11:18
+    Decorator Coding Exercise
+    Summary1:07
+
+    Overview3:08
+    Façade8:42
+    Summary1:25
+
+    Overview2:21
+    Handmade Flyweight9:34
+    Boost.Flyweight3:34
+    Text Formatting11:04
+    Flyweight Coding Exercise
+    Summary0:42
+
+    Overview2:07
+    Smart Pointers3:32
+    Property Proxy4:55
+    Virtual Proxy4:46
+    Communication Proxy5:47
+    Proxy vs Decorator1:18
+    Proxy Coding Exercise
+    Summary0:46
+
+    Overview3:33
+    Pointer Chain11:13
+    Broker Chain12:22
+    Chain of Responsibility Coding Exercise
+    Summary2:03
+
+    Overview5:28
+    Command6:42
+    Undo Operations5:39
+    Composite Command (Macro)10:53
+    Command Coding Exercise
+    Summary1:09
+
+    Overview4:14
+    Handmade Interpreter: Lexing8:05
+    Handmade Interpreter: Parsing12:23
+    Building Parsers with Boost.Spirit9:40
+    Interpreter Coding Exercise
+    Summary1:16
+
+    Overview1:37
+    Iterators in the Standard Library11:09
+    Binary Tree Iterator13:46
+    Tree Iterator with Coroutines5:51
+    Boost Iterator Façade5:38
+    Iterator Coding Exercise
+    Summary1:39
+
+    Overview1:13
+    Chat Room16:37
+    Event Broker8:18
+    Mediator Coding Exercise
+    Summary1:16
+
+    Overview1:41
+    Memento6:16
+    Undo and Redo10:15
+    Automatic Memento5:49
+    Memento Coding Exercise
+    Summary1:44
+
+    Overview2:20
+    Observer4:14
+    Observable7:01
+    Observable with Boost.Signals4:55
+    The Problem of Dependencies4:37
+    Thread Safety and Reentrancy9:57
+    Observer Coding Exercise
+    Summary1:35
+
+    Overview3:08
+    Classic State Implementation9:10
+    Handmade State Machine8:47
+    State Machine with Boost.MSM11:59
+    State Coding Exercise
+    Summary1:52
+
+    Overview1:50
+    Dynamic Strategy9:23
+    Static Strategy2:11
+    Strategy Coding Exercise
+    Summary0:26
+
+    Overview1:29
+    Template Method6:33
+    Template Method Coding Exercise
+    Summary0:31
+
+    Overview3:18
+    Intrusive Visitor7:30
+    Reflective Visitor6:47
+    Classic Visitor (Double Dispatch)16:58
+    Acyclic Visitor13:19
+    Multimethods12:19
+    Variant and std::visit8:38
+    Visitor Coding Exercise
+    Summary1:20
+
+    End of Course1:01

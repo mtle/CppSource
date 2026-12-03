@@ -1,0 +1,54 @@
+{
+  "version": 10,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 23,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "FreeBSD",
+      "displayName": "FreeBSD Release",
+      "description": "Default build using clang++ compiler (x64_x86 architecture)",
+      "generator": "Unix Makefiles",
+      "hidden": false,
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_COMPILER": "/usr/bin/clang++",
+        "CMAKE_C_COMPILER": "/usr/bin/clang",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "YES"
+      }
+    },
+    {
+      "name": "Windows",
+      "displayName": "Visual Studio Build Tools 2026 Release - amd64_x86",
+      "description": "Using compilers for Visual Studio 18 2026 (x64_x86 architecture)",
+      "generator": "Visual Studio 18 2026",
+      "toolset": "host=x64",
+      "architecture": "win32",
+      "hidden": false,
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_INSTALL_PREFIX": "${sourceDir}/install",
+        "CMAKE_C_COMPILER": "cl.exe",
+        "CMAKE_CXX_COMPILER": "cl.exe",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "YES"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "FreeBSD",
+      "configurePreset": "FreeBSD",
+      "configuration": "Release"
+    },
+    {
+      "name": "win-debug",
+      "displayName": "Visual Studio Build Tools 2026 Release - amd64_x86 - Debug",
+      "configurePreset": "Windows",
+      "configuration": "Debug"
+    }
+  ]
+
+}

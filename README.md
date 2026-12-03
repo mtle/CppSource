@@ -1,4 +1,7 @@
-CppSource
-=========
+# practice
 
-My C++ solutions to common problems source codes
+### Command to build
+
+```
+cmake --build .\build --config Release --target practice --
+```

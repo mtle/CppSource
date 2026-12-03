@@ -1,0 +1,56 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "Debug",
+            "displayName": "VSPro2022 - x64-debug",
+            "description": "Using compilers for Visual Studio 17 2022 (x64 architecture)",
+            "generator": "Visual Studio 17 2022",
+            "toolset": "host=x64",
+            "architecture": "x64",
+            "binaryDir": "${sourceDir}/build",
+            "installDir": "${sourceDir}/bin",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/bin",
+                "CMAKE_C_COMPILER": "cl.exe",
+                "CMAKE_CXX_COMPILER": "cl.exe",
+                "CMAKE_CXX_FLAGS": "/std:c++latest /nologo /EHsc /MDd /Zi /Od /RTC1 /W4 /DDEBUG"
+            }
+        },
+        {
+            "name": "Release",
+            "displayName": "VSPro2022 - x64-release",
+            "description": "Using compilers for Visual Studio 17 2022 (x64 architecture)",
+            "generator": "Visual Studio 17 2022",
+            "toolset": "host=x64",
+            "architecture": "x64",
+            "binaryDir": "${sourceDir}/build",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/bin",
+                "CMAKE_C_COMPILER": "cl.exe",
+                "CMAKE_CXX_COMPILER": "cl.exe",
+                "CMAKE_CXX_FLAGS": "/std:c++latest /nologo /EHsc /O2 /MD "
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "default",
+            "configurePreset": "Debug"
+        },
+        {
+            "name": "Debug",
+            "description": "x64 debug build preset",
+            "displayName": "VSPro2022 - amd64 - Debug Build",
+            "configurePreset": "Debug"
+        },
+        {
+            "name": "Release",
+            "description": "x64 release build preset",
+            "displayName": "VSPro2022 - amd64 - Release Build",
+            "configurePreset": "Release"
+        }
+    ]
+}
