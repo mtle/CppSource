@@ -46,15 +46,14 @@ function_declaration = delete;
 
 |Operator|Prototype|
 |--|--|
-|Assignment Operator|
-<pre>
-X& X::operator=(X rhs)
-{
+|<pre>
+X& X::operator=(X rhs) <br>
+{ <br>
 &nbsp; &nbsp; swap(rhs); <br>
-&emsp; $emsp;  return *this;
+&emsp; $emsp;  return *this; <br>
 }
 </pre>
-|
+|Assignment Operator|
 |Stream Insertion| |
 |Stream Extraction| |
 |Function Call Operator| |
