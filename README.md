@@ -44,23 +44,28 @@ function_declaration = delete;
 ## Operator Overloading
 ### Common Operators to Overload
 
-|Operator|Prototype|
-|--|--|
-|<pre>
+#### Assignment Operator
+<pre>
 X& X::operator=(X rhs) <br>
 { <br>
 &nbsp; &nbsp; swap(rhs); <br>
 &emsp; $emsp;  return *this; <br>
 }
 </pre>
-|Assignment Operator|
-|Stream Insertion| |
-|Stream Extraction| |
-|Function Call Operator| |
-|Logical Operators| |
-|Arithmetic Operators| |
-|Subscript Operator| |
-|Operators for Pointer-like Types | |
+<code>
+X& X::operator=(X rhs)
+{
+    swap(rhs);
+    return *this;
+}
+</code>
+#### Stream Insertion 
+#### Stream Extraction 
+#### Function Call Operator 
+#### Logical Operators 
+#### Arithmetic Operators 
+#### Subscript Operator 
+#### Operators for Pointer-like Types  
 
 
 ### Command to build
