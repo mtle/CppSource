@@ -1,11 +1,12 @@
 # Special member functions
 
 [cpp faq](https://isocpp.org/wiki/faq)
+<br>
 [microsoft](https://learn.microsoft.com/en-us/cpp/cpp/special-member-functions?view=msvc-160)
 
 
 ## Member function	typical form for class C:
-|--|--|
+|---|---|
 |Default constructor | C::C();|
 |Destructor | C::~C();|
 |Copy constructor |C::C (const C&);|
@@ -15,7 +16,7 @@
 
 The six special members functions described above are members implicitly declared on classes under certain circumstances:
 
-|--|--|--|
+|---|---|---|
 |Member function | implicitly defined | default definition|
 |Default constructor | if no other constructors	| does nothing|
 |Destructor | if no destructor | does nothing|
@@ -24,7 +25,7 @@ The six special members functions described above are members implicitly declare
 |Move constructor | if no destructor, no copy constructor and no copy nor move assignment | moves all members|
 |Move assignment | if no destructor, no copy constructor and no copy nor move assignment | moves all members|
 
-<!> [!NOTE]
+<!> NOTE
 > not all special member functions are implicitly defined in the same cases.
 > This is mostly due to backwards compatibility with C structures and earlier
 > C++ versions, and in fact some include deprecated cases. Fortunately, each
@@ -32,12 +33,10 @@ The six special members functions described above are members implicitly declare
 > definition or which are deleted by using the keywords default and delete,
 > respectively. The syntax is either one of:
 
-```
-```
+<code>
 function_declaration = default;
 function_declaration = delete;
-```
+</code>
 
 
-```
 
