@@ -46,10 +46,10 @@ function_declaration = delete;
 
 #### Assignment Operator
 <pre>
-X& X::operator=(X rhs) <br>
-{ <br>
-&nbsp; &nbsp; swap(rhs); <br>
-&emsp; $emsp;  return *this; <br>
+X& X::operator=(X rhs)
+{
+&nbsp; &nbsp; swap(rhs);
+  return *this;
 }
 </pre>
 <code>
