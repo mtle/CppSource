@@ -1,6 +1,6 @@
-# C++ practicee source
+# C++ practice source
 
-# Special member functions
+## C++ Special member functions
 
 [cpp faq](https://isocpp.org/wiki/faq)
 <br>
@@ -39,6 +39,29 @@
 function_declaration = default;
 function_declaration = delete;
 </code>
+
+
+## Operator Overloading
+### Common Operators to Overload
+
+|Operator|Prototype|
+|--|--|
+|Assignment Operator|
+<pre>
+X& X::operator=(X rhs)
+{
+&nbsp; &nbsp; swap(rhs); <br>
+&emsp; $emsp;  return *this;
+}
+</pre>
+|
+|Stream Insertion| |
+|Stream Extraction| |
+|Function Call Operator| |
+|Logical Operators| |
+|Arithmetic Operators| |
+|Subscript Operator| |
+|Operators for Pointer-like Types | |
 
 
 ### Command to build
