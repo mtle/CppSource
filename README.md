@@ -7,8 +7,7 @@
 [microsoft](https://learn.microsoft.com/en-us/cpp/cpp/special-member-functions?view=msvc-160)
 
 
-## Member function typical form for class C:
-
+| Member function | typical form for class C|
 |---|---|
 |Default constructor | C::C();|
 |Destructor | C::~C();|
@@ -19,8 +18,8 @@
 
 <p>The six special members functions described above are members implicitly declared on classes under certain circumstances:</p>
 
-|---|---|---|
 |Member function | implicitly defined | default definition|
+|---|---|---|
 |Default constructor | if no other constructors	| does nothing|
 |Destructor | if no destructor | does nothing|
 |Copy constructor | if no move constructor and no move assignment | copies all members|
