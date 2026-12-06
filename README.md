@@ -35,10 +35,10 @@
 > definition or which are deleted by using the keywords default and delete,
 > respectively. The syntax is either one of:
 
-<code>
+<pre>
 function_declaration = default;
 function_declaration = delete;
-</code>
+</pre>
 
 
 ## Operator Overloading
@@ -49,6 +49,11 @@ function_declaration = delete;
 
 #### Assignment Operator
 <pre>
+struct X {
+  X& operator=(const X&) = default;     // copy assignment operator
+  X& operator=(X&&) noexcept = default; // move assignment operator
+};
+
 X& X::operator=(X rhs)
 {
   swap(rhs);
@@ -57,16 +62,16 @@ X& X::operator=(X rhs)
 </pre>
 
 #### Stream Insertion 
-<code>
+<pre>
 std::ostream& operator<<(std::ostream& os, const T& obj)
 {
   // Write obj to stream
   return os;
 }
-</code>
+</pre>
 
 #### Stream Extraction 
-<code>
+<pre>
 std::istream& operator>>(std::istream& is, T& obj)
 {
   // Read obj from stream
@@ -74,43 +79,125 @@ std::istream& operator>>(std::istream& is, T& obj)
     is.setstate(std::ios::failbit);
   return is;
 }
-</code>
+</pre>
 
 #### Function Call Operator 
-<code>
+<pre>
 struct X {
     // Overloaded call operator
     int operator()(const std::string& y) {
         return /* ... */;
     }
 };
-</code>
+</pre>
+
+#### Comparison Operators - pre C++20
+<pre>
+#include <compare> // for comparison categories
+
+struct X {
+  friend auto operator<=>(const X&, const X&) = default; // defaulted three-way comparison
+  friend std::strong_ordering<=>(const X&, const X&);    // manual three-way comparison
+
+  friend bool operator==(const X&, const X&) = default;  // equality comparisons
+  friend bool operator!=(const X&, const X&) = default;  // defaultable since C++20
+
+  friend bool operator<(const X&, const X&) = default;   // relational comparisons
+  friend bool operator>(const X&, const X&) = default;   // defaultable since C++20
+  friend bool operator<=(const X&, const X&) = default;
+  friend bool operator>=(const X&, const X&) = default;
+};
+</pre>
 
 #### Comparison Operators - C++20
 
 [Guidelines on SO](https://stackoverflow.com/questions/4421706/what-are-the-basic-rules-and-idioms-for-operator-overloading/77055231#77055231)
 
-<code>
+<pre>
 #include <compare>
+#include <tuple>
 
 struct X {
   // defines ==, !=, <, >, <=, >=, <=>
   friend auto operator<=>(const X&, const X&) = default;
 };
-</code>
+</pre>
 
+Manual implementation of spaceship-operator 
+<pre>
+
+struct X {
+  // defines ==, !=, <, >, <=, >=, <=>
+  friend constexpr auto operator<=>(const X&, const X&) noexcept;
+private:
+  T x, y;
+};
+
+constexpr auto operator<=>(const X& l, const X& r) noexcept
+{
+    return std::tie(l.x, l.y) <=> std::tie(r.x, r.y);
+}
+
+</pre>
+
+Usage:
+<pre>
+int main() {
+    Point a{1,1};
+    Point b{-1,-1};
+
+    auto cmp = a <=> b;
+    // cmp is of type std::strong_ordering
+    if (cmp == std::strong_ordering::equal) {
+        std::cout << "Points are indistinguishable\n";
+    }
+    else if (cmp == std::strong_ordering::less) {
+        std::cout << "a is less\n";
+    }
+    else {
+        std::cout << "a is greater\n";
+    }
+    
+    return 0;
+}
+</pre>
 #### Logical Operators
 <p>The unary prefix negation `!` should be implemented as a member function. It is usually not a good idea to overload it because of how rare and surprising it is.</p>
 
-<code>
+<pre>
 struct X {
   X operator!() const { return /* ... */; }
 };
-</code>
+</pre>
 
 #### Arithmetic Operators 
+
+<pre>
+struct X {
+  friend X operator+(const X&, const X&); // binary plus
+  friend X operator*(const X&, const X&); // binary multiplication
+  friend X operator-(const X&, const X&); // binary minus
+  friend X operator/(const X&, const X&); // binary division
+  friend X operator%(const X&, const X&); // binary remainder
+
+  X operator+() const;                    // unary plus
+  X operator-() const;                    // unary minus
+
+  X& operator++();                        // prefix increment
+  X& operator--();                        // prefix decrement
+  X  operator++(int);                     // postfix increment
+  X  operator--(int);                     // postfix decrement
+
+  X& operator+=(const X&);                // compound arithmetic assignment
+  X& operator-=(const X&);
+  X& operator*(const X&);
+  X& operator/=(const X&);
+  X& operator%=(const X&);
+};
+</pre>
+
 1. Unary
-<code>
+<pre>
 struct X {
   X& operator++()
   {
@@ -124,10 +211,10 @@ struct X {
     return tmp;
   }
 };
-</code>
+</pre>
 
 2. Binary
-<code>
+<pre>
 struct X {
   X& operator+=(const X& rhs)
   {
@@ -142,24 +229,24 @@ inline X operator+(const X& lhs, const X& rhs)
   result += rhs;
   return result;
 }
-</code>
+</pre>
 
 #### Subscript Operator 
 <p>The subscript operator is a binary operator which must be implemented as a class member.</p>
-<code>
+<pre>
 struct X {
   value_type& operator[](index_type idx);
   const value_type& operator[](index_type idx) const;
   // ...
 };
-</code>
+</pre>
 
 
 
 ### Command to build
 
-<code>
+<pre>
 cmake --build .\build --config Release --target practice --
-</code>
+</pre>
 
 

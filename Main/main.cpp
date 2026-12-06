@@ -1,3 +1,7 @@
+#include "test.hpp"
+#include <iostream>
+
+/*
 #include "./utilities.hpp"
 #include "./typedefs.hpp"
 //#include "./list/test_singlylinkedlist.hpp"
@@ -94,11 +98,16 @@ int solve()
    return 0;
 }
 } // end ns MAIN
+*/
 
-int main(int, char **)
+int main(int argc, char **argv)
 {
    //Solution sol;
    //auto r = sol.solve();
-   auto r = MAIN::solve();
-   std::cout << "\nSUCCESS: " << r << std::endl;
+   //auto r = MAIN::solve();
+   Test t;
+   t.print();
+   // std::cout << "\nSUCCESS: " << r << std::endl;
+
+   return 0;
 }
