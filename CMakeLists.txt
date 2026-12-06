@@ -1,16 +1,15 @@
-cmake_minimum_required(VERSION 3.21 FATAL_ERROR)
+# Top level CMakeLists
+cmake_minimum_required(VERSION 3.23 FATAL_ERROR)
 
 # ------------------ Project Name ------------------
 set(PROJECT_NAME "practice")
 
 # ------------------ Project Setup ------------------
-project(${PROJECT_NAME} VERSION 0.1.0 LANGUAGES CXX)
-# project(practice VERSION 0.1.0 LANGUAGES C CXX)
+project(${PROJECT_NAME} VERSION 1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
-#set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -std:c++latest -nologo -EHsc")
 
 add_custom_target(print_config ALL
   # Prints "Config is Debug" in this single-config case
@@ -69,11 +68,12 @@ endif()
 
 
 # ------------------ Build Target ------------------
-add_subdirectory(Main)
+# add_subdirectory(Main)
 # add_subdirectory(common)
 
 # Additional objects/libraries
-add_subdirectory(test)
+add_subdirectory(test_interface)
+add_subdirectory(test_object)
 # add_subdirectory(array)
 # add_subdirectory(design-patterns-cplusplus)
 # add_subdirectory(linked-lists)
@@ -82,7 +82,13 @@ add_subdirectory(test)
 # add_subdirectory(string)
 # add_subdirectory(tree)
 
-# add_executable(practice main.cpp)
+#add_executable(${PROJECT_NAME} PRIVATE Main/main.cpp)
+add_executable(${PROJECT_NAME})
+# add sources to the example executable
+target_sources(${PROJECT_NAME} PRIVATE Main/main.cpp)
+# link libraries "hello" and "hello_header_only" to the example executable the
+# libraries are described in the subdirectories
+target_link_libraries(${PROJECT_NAME} PRIVATE test_interface test_object)
 
 # ------------------ Output Directory ------------------
 message("bin dir: ${CMAKE_BINARY_DIR}")

@@ -3,6 +3,7 @@
 #include "../typedefs.hpp"
 #include <random>
 
+namespace {
 int generate_rn(const pair<int,int>& range) {
     // 1. Obtain a random seed from the hardware
     std::random_device rd;
@@ -19,6 +20,7 @@ int generate_rn(const pair<int,int>& range) {
     std::cout << "Random number between " << range.first << " and " << range.second << ": " << random_num << std::endl;
     return random_num;
 }
+};
 
 class QuickSelectAlg
 {

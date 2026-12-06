@@ -1,4 +1,5 @@
-#include "test.hpp"
+#include <test_interface.hpp>
+#include <test_object.hpp>
 #include <iostream>
 
 /*
@@ -105,8 +106,10 @@ int main(int argc, char **argv)
    //Solution sol;
    //auto r = sol.solve();
    //auto r = MAIN::solve();
-   Test t;
-   t.print();
+   TestInterface ti;
+   ti.print();
+   TestObject to;
+   to.print();
    // std::cout << "\nSUCCESS: " << r << std::endl;
 
    return 0;

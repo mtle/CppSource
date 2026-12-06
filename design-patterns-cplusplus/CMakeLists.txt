@@ -1,17 +1,22 @@
-cmake_minimum_required(VERSION 3.15)
-
-# set(CMAKE_CXX_COMPILER /usr/bin/clang++)
-# set(CMAKE_C_COMPILER /usr/bin/clang)
+# Top level CMakeLists
+cmake_minimum_required(VERSION 3.23 FATAL_ERROR)
 
 # ------------------ Project Name ------------------
 set(PROJECT_NAME "DesignPatterns")
 
 # ------------------ Project Setup ------------------
-project(${PROJECT_NAME} VERSION 0.1.0 LANGUAGES CXX)
+project(${PROJECT_NAME} VERSION 1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
-# set_property(TARGET ${PROJECT_NAME} PROPERTY CXX_STANDARD 20)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+add_custom_target(print_config ALL
+  # Prints "Config is Debug" in this single-config case
+  COMMAND ${CMAKE_COMMAND} -E echo "Config is $<CONFIG>"
+  VERBATIM
+)
+
 
 # ------------------ System names -----------------------
 if(APPLE)
@@ -37,18 +42,12 @@ endif()
 # https://cmake.org/cmake/help/latest/variable/CMAKE_LANG_COMPILER_ID.html
 # ------------------ Compiler Warnings ------------------
 if (CMAKE_CXX_COMPILER_ID STREQUAL "MSVC")
-    target_compile_options(${PROJECT_NAME} PRIVATE /W3 /wd4820 /wd4626 /wd5027 /wd4625 /wd5045 /wd4365)
+    target_compile_options(${PROJECT_NAME} PRIVATE /W3 /wd4820 /wd4626 /wd5027 /wd4625 /wd5045 /wd4365 /nologo /EHsc)
 elseif (CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
-    target_compile_options(${PROJECT_NAME} PRIVATE -Wall)
+    target_compile_options(${PROJECT_NAME} PRIVATE -Wall -Wextra -Wpedantic)
 elseif (CMAKE_CXX_COMPILER_ID STREQUAL "Clang")
     #    target_compile_options(${PROJECT_NAME} PRIVATE -Wall)
 endif()
-
-#if(MSVC)
-#    target_compile_options(${PROJECT_NAME} PRIVATE /W3 /wd4820 /wd4626 /wd5027 /wd4625 /wd5045 /wd4365)
-#else()
-#    target_compile_options(${PROJECT_NAME} PRIVATE -Wall)
-#endif()
 
 # ------------------ Build Target ------------------
 #[==[
@@ -80,7 +79,12 @@ set(SOURCES
 # add_subdirectory(22-strategy)
 # add_subdirectory(23-template-method)
 # add_subdirectory(24-visitor)
-add_executable(hello ${SOURCES})
+
+add_executable(${PROJECT_NAME})
+# add sources to the example executable
+target_sources(${PROJECT_NAME} PRIVATE apps/main.cpp)
+target_link_libraries(${PROJECT_NAME} PRIVATE )
+
 
 # ------------------ Output Directory ------------------
 message("bin dir: ${CMAKE_BINARY_DIR}")
