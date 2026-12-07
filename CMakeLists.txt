@@ -69,11 +69,12 @@ endif()
 
 # ------------------ Build Target ------------------
 # add_subdirectory(Main)
+add_subdirectory(gtests)
 # add_subdirectory(common)
 
 # Additional objects/libraries
-add_subdirectory(test_interface)
-add_subdirectory(test_object)
+#add_subdirectory(test_interface)
+#add_subdirectory(test_object)
 # add_subdirectory(array)
 # add_subdirectory(design-patterns-cplusplus)
 # add_subdirectory(linked-lists)
@@ -82,13 +83,22 @@ add_subdirectory(test_object)
 # add_subdirectory(string)
 # add_subdirectory(tree)
 
-#add_executable(${PROJECT_NAME} PRIVATE Main/main.cpp)
-add_executable(${PROJECT_NAME})
+# -- No GTests
+# add_executable(${PROJECT_NAME})
 # add sources to the example executable
-target_sources(${PROJECT_NAME} PRIVATE Main/main.cpp)
-# link libraries "hello" and "hello_header_only" to the example executable the
-# libraries are described in the subdirectories
-target_link_libraries(${PROJECT_NAME} PRIVATE test_interface test_object)
+# target_sources(${PROJECT_NAME} PRIVATE Main/main.cpp)
+# Add link libraries: libraries are described in the subdirectories
+# target_link_libraries(${PROJECT_NAME} PRIVATE test_interface test_object)
+
+# -- GoogleTests --
+enable_testing()
+find_package(GTest REQUIRED)
+add_executable(${PROJECT_NAME})
+target_sources(${PROJECT_NAME} PRIVATE gtests/gtest_tests.cpp)
+# Add link libraries: libraries are described in the subdirectories
+target_link_libraries(${PROJECT_NAME} PRIVATE GTest::gtest_main)
+include (GoogleTest)
+gtest_discover_tests(${PROJECT_NAME})
 
 # ------------------ Output Directory ------------------
 message("bin dir: ${CMAKE_BINARY_DIR}")

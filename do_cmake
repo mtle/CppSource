@@ -1,0 +1,8 @@
+#!/usr/local/bin/zsh
+
+cmake -S . -B build
+cmake --build build
+
+ctest --test-dir build/gtests --output-on-failure
+
+# vi: set ts=4 sw=4 :

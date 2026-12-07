@@ -244,9 +244,21 @@ struct X {
 
 
 ### Command to build
-
+1.  With `preset`
 <pre>
 cmake --build .\build --config Release --target practice --
+</pre>
+
+2.  With `googletest` and `ctest`
+<pre>
+#!/usr/local/bin/zsh
+
+cmake -S . -B build
+cmake --build build
+
+ctest --test-dir build/gtests --output-on-failure
+
+# vi: set ts=4 sw=4 :
 </pre>
 
 

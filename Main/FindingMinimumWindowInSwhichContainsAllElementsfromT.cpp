@@ -47,24 +47,11 @@ leetcode: http://leetcode.com/2010/11/finding-minimum-window-in-s-which.html
 */
 
 #include <iostream>
-#include <sstream>
-#include <iomanip>
 #include <string>
-#include <memory>
-#include <cstdlib>
 #include <vector>
-#include <new>
-#include <unordered_set>
 #include <unordered_map>
-#include <set>
-#include <map>
 #include <algorithm>
-#include <utility>
-#include <bitset>
-#include <stdexcept>
-#include <cassert>
 
-typedef unsigned int uint;
 using namespace std;
 
 template<typename U, typename V> void printMap (unordered_map<U, V>& m)
@@ -76,7 +63,7 @@ template<typename U, typename V> void printMap (unordered_map<U, V>& m)
 	cout << endl;
 }
 
-pair<int,int> minWindow (const string& txt, string const &pat)
+pair<int,int> minWindow (const string& txt, const string& pat)
 {
 	unordered_map<char,int> hasChar;
 	unordered_map<char,int> hasFound;
