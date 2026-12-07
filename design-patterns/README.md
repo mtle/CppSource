@@ -1,58 +1,148 @@
-## C++ Design Patterns
+# C++ Design Patterns
 
 C++ Implementation for 23 Design Patterns
 
-#### Creational Patterns 
-- [Abstract Factory], families of product objects
+## Creational Patterns 
+### [Abstract Factory]
+<p>families of product objects</p>
 ![image](./images/AbstractFactory.png)
-- [Builder], how a composite object gets created
+
+### [Builder]
+<p>
+how a composite object gets created
+</p>
 ![image](./images/Builder.png)
-- [Factory Method], subclass of object that is instantiated
+
+### [Factory Method]
+<p>
+subclass of object that is instantiated
+</p>
 ![image](./images/Factory.png)
-- [Prototype], class of object that is instantiated
+
+### [Prototype]
+<p>
+class of object that is instantiated
+</p>
 ![image](images/Prototype.png)
-- [Singleton], the sole instance of a class 
+
+### [Singleton]
+<p>
+the sole instance of a class 
+</p>
 ![image](./images/SingletonPattern.png)
-#### Structural Patterns
-- [Adapter], interface to an object
+
+## Structural Patterns
+### [Adapter]
+<p>
+interface to an object
+</p>
 ![image](./images/Adapter.png)
-- [Bridge], implementation of an object 
+
+### [Bridge]
+<p>
+implementation of an object 
+</p>
 ![image](./images/Bridge.png)
-- [Composite], structure and composition of an object
+
+### [Composite]
+<p>
+structure and composition of an object
+</p>
 ![image](./images/Composite.png)
-- [Decorator], responsibilities of an object without subclassing
+
+### [Decorator]
+<p>
+responsibilities of an object without subclassing
+</p>
 ![image](./images/Decorator.png)
-- [Façade], interface to a subsystem
+
+### [Façade]
+<p>
+interface to a subsystem
+</p>
 ![image](./images/Facade.png)
-- [Flyweight], storage costs of objects
+
+### [Flyweight]
+<p>
+storage costs of objects
+</p>
 ![image](./images/Flyweight.png)
-- [Proxy], how an object is accessed (its location)
+
+### [Proxy]
+<p>
+how an object is accessed (its location)
+</p>
 ![image](./images/Proxy.png)
-#### Behavioral Patterns
-- [Chain of Responsibility], object that can fulfill a request
+
+## Behavioral Patterns
+
+### [Chain of Responsibility]
+<p>
+object that can fulfill a request
+</p>
 ![image](./images/ChainOfResponsibility.png)
-- [Command], when and how a request is fulfilled
+
+### [Command]
+<p>
+when and how a request is fulfilled
+</p>
 ![image](./images/Command.PNG)
-- [Interpreter], grammar and interpretation of a language
+
+### [Interpreter]
+<p>
+grammar and interpretation of a language
+</p>
 ![image](./images/Interpreter.PNG)
-- [Iterator], how an aggregate's elements are accessed
+
+### [Iterator]
+<p>
+how an aggregate's elements are accessed
+</p>
 ![image](./images/Iterator.png)
-- [Mediator], how and which objects interact with each other
+
+### [Mediator]
+<p>
+how and which objects interact with each other
+</p>
 ![image](./images/Mediator.PNG)
-- [Memento], what private information is stored outside an object, and when 
+
+### [Memento]
+<p>
+what private information is stored outside an object, and when 
+</p>
 ![image](./images/Memento.PNG)
-- [Observer], how the dependent objects stay up to date
+
+### [Observer]
+<p>
+how the dependent objects stay up to date
+</p>
 ![image](./images/Observer.PNG)
-- [State], states of an object
+
+### [State]
+<p>
+states of an object
+</p>
 ![image](./images/State.PNG)
-- [Strategy], an algorithm
+
+### [Strategy]
+<p>
+an algorithm
+</p>
 ![image](./images/Strategy.PNG)
-- [Template Method], steps of an algorithm
+
+### [Template Method]
+<p>
+steps of an algorithm
+</p>
 ![image](./images/TemplateMethod.png)
-- [Visitor], operations that can be applied to objects without changing their classes
+
+### [Visitor]
+<p>
+operations that can be applied to objects without changing their classes
+</p>
 ![image](./images/Visitor.PNG)
 
-### References
+## References
 Design patterns in this repository are based on
 
 * [Design Patterns by The "Gang of Four"]
@@ -65,28 +155,28 @@ Design patterns in this repository are based on
 [Wikipedia]: https://en.wikipedia.org/wiki/Software_design_pattern
 [Design Patterns]: https://refactoring.guru/design-patterns
 
-[Abstract Factory]: https://github.com/Junzhuodu/design-patterns/tree/master/CreationalPatterns/abstract-factory
-[Builder]: https://github.com/Junzhuodu/design-patterns/tree/master/CreationalPatterns/builder
-[Factory Method]: https://github.com/Junzhuodu/design-patterns/tree/master/CreationalPatterns/factory-method
-[Prototype]: https://github.com/Junzhuodu/design-patterns/tree/master/CreationalPatterns/prototype
-[Singleton]: https://github.com/Junzhuodu/design-patterns/tree/master/CreationalPatterns/singleton
+[Abstract Factory]: https://github.com/mtle/design-patterns/tree/master/creational/abstract-factory
+[Builder]: https://github.com/mtle/design-patterns/tree/master/creational/builder
+[Factory Method]: https://github.com/mtle/design-patterns/tree/master/creational/factory
+[Prototype]: https://github.com/mtle/design-patterns/tree/master/creational/prototype
+[Singleton]: https://github.com/mtle/design-patterns/tree/master/creational/singleton
 
-[Adapter]: https://github.com/Junzhuodu/design-patterns/tree/master/StructuralPatterns/adapter
-[Bridge]: https://github.com/Junzhuodu/design-patterns/tree/master/StructuralPatterns/bridge 
-[Composite]: https://github.com/Junzhuodu/design-patterns/tree/master/StructuralPatterns/composite
-[Decorator]: https://github.com/Junzhuodu/design-patterns/tree/master/StructuralPatterns/decorator
-[Façade]: https://github.com/Junzhuodu/design-patterns/tree/master/StructuralPatterns/facade
-[Flyweight]: https://github.com/Junzhuodu/design-patterns/tree/master/StructuralPatterns/flyweight
-[Proxy]: https://github.com/Junzhuodu/design-patterns/tree/master/StructuralPatterns/proxy
+[Adapter]: https://github.com/mtle/design-patterns/tree/master/structural/adapter
+[Bridge]: https://github.com/mtle/design-patterns/tree/master/structural/bridge 
+[Composite]: https://github.com/mtle/design-patterns/tree/master/structural/composite
+[Decorator]: https://github.com/mtle/design-patterns/tree/master/structural/decorator
+[Façade]: https://github.com/mtle/design-patterns/tree/master/structural/facade
+[Flyweight]: https://github.com/mtle/design-patterns/tree/master/structural/flyweight
+[Proxy]: https://github.com/mtle/design-patterns/tree/master/structural/proxy
 
-[Chain of Responsibility]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/chain-of-responsibility
-[Command]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/command
-[Interpreter]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/interpreter
-[Iterator]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/iterator
-[Mediator]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/mediator
-[Memento]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/memento
-[Observer]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/observer
-[State]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/state
-[Strategy]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/strategy
-[Template Method]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/template-method
-[Visitor]: https://github.com/Junzhuodu/design-patterns/tree/master/BehaviroalPatterns/visitor
+[Chain of Responsibility]: https://github.com/mtle/design-patterns/tree/master/behavioral/chain-of-responsibility
+[Command]: https://github.com/mtle/design-patterns/tree/master/behavioral/command
+[Interpreter]: https://github.com/mtle/design-patterns/tree/master/behavioral/interpreter
+[Iterator]: https://github.com/mtle/design-patterns/tree/master/behavioral/iterator
+[Mediator]: https://github.com/mtle/design-patterns/tree/master/behavioral/mediator
+[Memento]: https://github.com/mtle/design-patterns/tree/master/behavioral/memento
+[Observer]: https://github.com/mtle/design-patterns/tree/master/behavioral/observer
+[State]: https://github.com/mtle/design-patterns/tree/master/behavioral/state
+[Strategy]: https://github.com/mtle/design-patterns/tree/master/behavioral/strategy
+[Template Method]: https://github.com/mtle/design-patterns/tree/master/behavioral/template-method
+[Visitor]: https://github.com/mtle/design-patterns/tree/master/behavioral/visitor
