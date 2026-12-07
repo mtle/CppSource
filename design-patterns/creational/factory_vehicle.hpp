@@ -52,7 +52,7 @@ class VehicleFactory
 };
 
 // Concrete creators
-class TwoWheelFactory
+class TwoWheelFactory : public VehicleFactory
 {
   public:
     std::unique_ptr<Vehicle> create() override
@@ -61,7 +61,7 @@ class TwoWheelFactory
     }
 };
 
-class FourWheelFactory
+class FourWheelFactory : public VehicleFactory
 {
   public:
     std::unique_ptr<Vehicle> create() override
@@ -90,9 +90,10 @@ std::string test()
 {
   //std::unique_ptr<VehicleFactory> twoWheelFactory = std::make_unique<TwoWheelFactory>();
   std::unique_ptr<VehicleFactory> fourWheelFactory = std::make_unique<FourWheelFactory>();
-  std::unique_ptr<Vehicle> fourWheel = fourWheelFactory->getVehicle();
-  fourWheel->printVehicle();
-  return fourWheel->getType();
+  Client fourWheelClient(std::move(fourWheelFactory));
+  auto vehicle = fourWheelClient.getVehicle();
+  vehicle->printVehicle();
+  return vehicle->getType();
 }
 
 }

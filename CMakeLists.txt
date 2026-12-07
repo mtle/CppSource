@@ -66,6 +66,7 @@ endif()
 
 # ------------------ Build Target ------------------
 # add_subdirectory(Main)
+add_subdirectory(design-patterns)
 add_subdirectory(gtests)
 # add_subdirectory(common)
 
