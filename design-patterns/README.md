@@ -5,30 +5,35 @@ C++ Implementation for 23 Design Patterns
 ## Creational Patterns 
 ### [Abstract Factory]
 <p>families of product objects</p>
+
 ![image](./images/AbstractFactory.png)
 
 ### [Builder]
 <p>
 how a composite object gets created
 </p>
+
 ![image](./images/Builder.png)
 
 ### [Factory Method]
 <p>
 subclass of object that is instantiated
 </p>
+
 ![image](./images/Factory.png)
 
 ### [Prototype]
 <p>
 class of object that is instantiated
 </p>
+
 ![image](images/Prototype.png)
 
 ### [Singleton]
 <p>
 the sole instance of a class 
 </p>
+
 ![image](./images/SingletonPattern.png)
 
 ## Structural Patterns
@@ -36,42 +41,49 @@ the sole instance of a class
 <p>
 interface to an object
 </p>
+
 ![image](./images/Adapter.png)
 
 ### [Bridge]
 <p>
 implementation of an object 
 </p>
+
 ![image](./images/Bridge.png)
 
 ### [Composite]
 <p>
 structure and composition of an object
 </p>
+
 ![image](./images/Composite.png)
 
 ### [Decorator]
 <p>
 responsibilities of an object without subclassing
 </p>
+
 ![image](./images/Decorator.png)
 
 ### [Façade]
 <p>
 interface to a subsystem
 </p>
+
 ![image](./images/Facade.png)
 
 ### [Flyweight]
 <p>
 storage costs of objects
 </p>
+
 ![image](./images/Flyweight.png)
 
 ### [Proxy]
 <p>
 how an object is accessed (its location)
 </p>
+
 ![image](./images/Proxy.png)
 
 ## Behavioral Patterns
@@ -80,66 +92,77 @@ how an object is accessed (its location)
 <p>
 object that can fulfill a request
 </p>
+
 ![image](./images/ChainOfResponsibility.png)
 
 ### [Command]
 <p>
 when and how a request is fulfilled
 </p>
+
 ![image](./images/Command.PNG)
 
 ### [Interpreter]
 <p>
 grammar and interpretation of a language
 </p>
+
 ![image](./images/Interpreter.PNG)
 
 ### [Iterator]
 <p>
 how an aggregate's elements are accessed
 </p>
+
 ![image](./images/Iterator.png)
 
 ### [Mediator]
 <p>
 how and which objects interact with each other
 </p>
+
 ![image](./images/Mediator.PNG)
 
 ### [Memento]
 <p>
 what private information is stored outside an object, and when 
 </p>
+
 ![image](./images/Memento.PNG)
 
 ### [Observer]
 <p>
 how the dependent objects stay up to date
 </p>
+
 ![image](./images/Observer.PNG)
 
 ### [State]
 <p>
 states of an object
 </p>
+
 ![image](./images/State.PNG)
 
 ### [Strategy]
 <p>
 an algorithm
 </p>
+
 ![image](./images/Strategy.PNG)
 
 ### [Template Method]
 <p>
 steps of an algorithm
 </p>
+
 ![image](./images/TemplateMethod.png)
 
 ### [Visitor]
 <p>
 operations that can be applied to objects without changing their classes
 </p>
+
 ![image](./images/Visitor.PNG)
 
 ## References
