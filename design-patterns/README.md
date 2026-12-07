@@ -155,28 +155,28 @@ Design patterns in this repository are based on
 [Wikipedia]: https://en.wikipedia.org/wiki/Software_design_pattern
 [Design Patterns]: https://refactoring.guru/design-patterns
 
-[Abstract Factory]: https://github.com/mtle/design-patterns/tree/master/creational/abstract-factory
-[Builder]: https://github.com/mtle/design-patterns/tree/master/creational/builder
-[Factory Method]: https://github.com/mtle/design-patterns/tree/master/creational/factory
-[Prototype]: https://github.com/mtle/design-patterns/tree/master/creational/prototype
-[Singleton]: https://github.com/mtle/design-patterns/tree/master/creational/singleton
+[Abstract Factory]: https://github.com/mtle/CppSource/tree/master/design-patterns/creational/abstract-factory
+[Builder]: https://github.com/mtle/CppSource/tree/master/design-patterns/creational/builder
+[Factory Method]: https://github.com/mtle/CppSource/tree/master/design-patterns/creational/factory
+[Prototype]: https://github.com/mtle/CppSource/tree/master/design-patterns/creational/prototype
+[Singleton]: https://github.com/mtle/CppSource/tree/master/design-patterns/creational/singleton
 
-[Adapter]: https://github.com/mtle/design-patterns/tree/master/structural/adapter
-[Bridge]: https://github.com/mtle/design-patterns/tree/master/structural/bridge 
-[Composite]: https://github.com/mtle/design-patterns/tree/master/structural/composite
-[Decorator]: https://github.com/mtle/design-patterns/tree/master/structural/decorator
-[Façade]: https://github.com/mtle/design-patterns/tree/master/structural/facade
-[Flyweight]: https://github.com/mtle/design-patterns/tree/master/structural/flyweight
-[Proxy]: https://github.com/mtle/design-patterns/tree/master/structural/proxy
+[Adapter]: https://github.com/mtle/CppSource/tree/master/design-patterns/structural/adapter
+[Bridge]: https://github.com/mtle/CppSource/tree/master/design-patterns/structural/bridge 
+[Composite]: https://github.com/mtle/CppSource/tree/master/design-patterns/structural/composite
+[Decorator]: https://github.com/mtle/CppSource/tree/master/design-patterns/structural/decorator
+[Façade]: https://github.com/mtle/CppSource/tree/master/design-patterns/structural/facade
+[Flyweight]: https://github.com/mtle/CppSource/tree/master/design-patterns/structural/flyweight
+[Proxy]: https://github.com/mtle/CppSource/tree/master/design-patterns/structural/proxy
 
-[Chain of Responsibility]: https://github.com/mtle/design-patterns/tree/master/behavioral/chain-of-responsibility
-[Command]: https://github.com/mtle/design-patterns/tree/master/behavioral/command
-[Interpreter]: https://github.com/mtle/design-patterns/tree/master/behavioral/interpreter
-[Iterator]: https://github.com/mtle/design-patterns/tree/master/behavioral/iterator
-[Mediator]: https://github.com/mtle/design-patterns/tree/master/behavioral/mediator
-[Memento]: https://github.com/mtle/design-patterns/tree/master/behavioral/memento
-[Observer]: https://github.com/mtle/design-patterns/tree/master/behavioral/observer
-[State]: https://github.com/mtle/design-patterns/tree/master/behavioral/state
-[Strategy]: https://github.com/mtle/design-patterns/tree/master/behavioral/strategy
-[Template Method]: https://github.com/mtle/design-patterns/tree/master/behavioral/template-method
-[Visitor]: https://github.com/mtle/design-patterns/tree/master/behavioral/visitor
+[Chain of Responsibility]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/chain-of-responsibility
+[Command]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/command
+[Interpreter]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/interpreter
+[Iterator]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/iterator
+[Mediator]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/mediator
+[Memento]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/memento
+[Observer]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/observer
+[State]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/state
+[Strategy]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/strategy
+[Template Method]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/template-method
+[Visitor]: https://github.com/mtle/CppSource/tree/master/design-patterns/behavioral/visitor
